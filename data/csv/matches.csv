@@ -1,0 +1,75 @@
+match_id,season,match_date,venue,city,stage,team1,team2,toss_winner,toss_decision,winner,result,super_over_winner,win_by_runs,win_by_wickets,player_of_match
+1527674,2026,2026-03-28,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,League,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,6,JA Duffy
+1527675,2026,2026-03-29,"Wankhede Stadium, Mumbai",Mumbai,League,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,win,,,6,SN Thakur
+1527676,2026,2026-03-30,"Barsapara Cricket Stadium, Guwahati",Guwahati,League,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,win,,,8,N Burger
+1527677,2026,2026-03-31,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,League,Gujarat Titans,Punjab Kings,Punjab Kings,field,Punjab Kings,win,,,3,C Connolly
+1527678,2026,2026-04-01,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,win,,,6,Sameer Rizvi
+1527679,2026,2026-04-02,"Eden Gardens, Kolkata",Kolkata,League,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,win,,65,,Nithish Kumar Reddy
+1527680,2026,2026-04-03,MA Chidambaram Stadium,Chennai,League,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,win,,,5,Priyansh Arya
+1527681,2026,2026-04-04,Arun Jaitley Stadium,Delhi,League,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,win,,,6,Sameer Rizvi
+1527682,2026,2026-04-04,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Rajasthan Royals,win,,6,,Ravi Bishnoi
+1527683,2026,2026-04-05,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,win,,,5,Mohammed Shami
+1527684,2026,2026-04-05,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,League,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,win,,43,,TH David
+1527685,2026,2026-04-06,"Eden Gardens, Kolkata",Kolkata,League,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,,no result,,,,
+1527686,2026,2026-04-07,"Barsapara Cricket Stadium, Guwahati",Guwahati,League,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,win,,27,,YBK Jaiswal
+1527687,2026,2026-04-08,Arun Jaitley Stadium,Delhi,League,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,Gujarat Titans,win,,1,,Rashid Khan
+1527688,2026,2026-04-09,"Eden Gardens, Kolkata",Kolkata,League,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,win,,,3,MD Choudhary
+1527689,2026,2026-04-10,"Barsapara Cricket Stadium, Guwahati",Guwahati,League,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,win,,,6,V Suryavanshi
+1527690,2026,2026-04-11,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,League,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Punjab Kings,win,,,6,SS Iyer
+1527691,2026,2026-04-11,MA Chidambaram Stadium,Chennai,League,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,win,,23,,SV Samson
+1527692,2026,2026-04-12,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,win,,,7,M Prasidh Krishna
+1527693,2026,2026-04-12,"Wankhede Stadium, Mumbai",Mumbai,League,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bengaluru,win,,18,,PD Salt
+1529264,2026,2026-04-13,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,win,,57,,PP Hinge
+1529265,2026,2026-04-14,MA Chidambaram Stadium,Chennai,League,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,win,,32,,Noor Ahmad
+1529266,2026,2026-04-15,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,League,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,5,JR Hazlewood
+1529267,2026,2026-04-16,"Wankhede Stadium, Mumbai",Mumbai,League,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,win,,,7,Arshdeep Singh
+1529268,2026,2026-04-17,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,bat,Gujarat Titans,win,,,5,Shubman Gill
+1529269,2026,2026-04-18,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,League,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,win,,,6,T Stubbs
+1529270,2026,2026-04-18,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,win,,10,,E Malinga
+1529271,2026,2026-04-19,"Eden Gardens, Kolkata",Kolkata,League,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,win,,,4,CV Varun
+1529272,2026,2026-04-19,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,League,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,Punjab Kings,win,,54,,Priyansh Arya
+1529273,2026,2026-04-20,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,Mumbai Indians,win,,99,,Tilak Varma
+1529274,2026,2026-04-21,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,win,,47,,Abhishek Sharma
+1529275,2026,2026-04-22,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,Rajasthan Royals,win,,40,,RA Jadeja
+1529276,2026,2026-04-23,"Wankhede Stadium, Mumbai",Mumbai,League,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,win,,103,,SV Samson
+1529277,2026,2026-04-24,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,League,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,5,V Kohli
+1529278,2026,2026-04-25,Arun Jaitley Stadium,Delhi,League,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,win,,,6,KL Rahul
+1529279,2026,2026-04-25,"Sawai Mansingh Stadium, Jaipur",Jaipur,League,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,win,,,5,Ishan Kishan
+1529280,2026,2026-04-26,MA Chidambaram Stadium,Chennai,League,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,win,,,8,K Rabada
+1529281,2026,2026-04-26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,,tie,Kolkata Knight Riders,,,RK Singh
+1529282,2026,2026-04-27,Arun Jaitley Stadium,Delhi,League,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,9,JR Hazlewood
+1529283,2026,2026-04-28,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,League,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,win,,,6,D Ferreira
+1529284,2026,2026-04-29,"Wankhede Stadium, Mumbai",Mumbai,League,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Sunrisers Hyderabad,win,,,6,H Klaasen
+1529285,2026,2026-04-30,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,win,,,4,JO Holder
+1529286,2026,2026-05-01,"Sawai Mansingh Stadium, Jaipur",Jaipur,League,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Delhi Capitals,win,,,7,KL Rahul
+1529287,2026,2026-05-02,MA Chidambaram Stadium,Chennai,League,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,win,,,8,RD Gaikwad
+1529288,2026,2026-05-03,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,win,,,7,CV Varun
+1529289,2026,2026-05-03,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,win,,,4,JO Holder
+1529290,2026,2026-05-04,"Wankhede Stadium, Mumbai",Mumbai,League,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,win,,,6,RD Rickelton
+1529291,2026,2026-05-05,Arun Jaitley Stadium,Delhi,League,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,win,,,8,SV Samson
+1529292,2026,2026-05-06,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,win,,33,,PJ Cummins
+1529293,2026,2026-05-07,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,win,,9,,MR Marsh
+1529294,2026,2026-05-08,Arun Jaitley Stadium,Delhi,League,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,win,,,8,FH Allen
+1529295,2026,2026-05-09,"Sawai Mansingh Stadium, Jaipur",Jaipur,League,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,win,,77,,Rashid Khan
+1529296,2026,2026-05-10,MA Chidambaram Stadium,Chennai,League,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,win,,,5,J Overton
+1529297,2026,2026-05-10,"Shaheed Veer Narayan Singh International Stadium, Raipur",Raipur,League,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,2,B Kumar
+1529298,2026,2026-05-11,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,League,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,win,,,3,M Tiwari
+1529299,2026,2026-05-12,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,win,,82,,K Rabada
+1529300,2026,2026-05-13,"Shaheed Veer Narayan Singh International Stadium, Raipur",Raipur,League,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,6,V Kohli
+1529301,2026,2026-05-14,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,League,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,win,,,6,Tilak Varma
+1529302,2026,2026-05-15,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,win,,,7,MR Marsh
+1529303,2026,2026-05-16,"Eden Gardens, Kolkata",Kolkata,League,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,Kolkata Knight Riders,win,,29,,SP Narine
+1529304,2026,2026-05-17,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,League,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,win,,23,,VR Iyer
+1529305,2026,2026-05-17,Arun Jaitley Stadium,Delhi,League,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,win,,,5,MA Starc
+1529306,2026,2026-05-18,MA Chidambaram Stadium,Chennai,League,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,win,,,5,Ishan Kishan
+1529307,2026,2026-05-19,"Sawai Mansingh Stadium, Jaipur",Jaipur,League,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,win,,,7,V Suryavanshi
+1529308,2026,2026-05-20,"Eden Gardens, Kolkata",Kolkata,League,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,win,,,4,MK Pandey
+1529309,2026,2026-05-21,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,League,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,win,,89,,Mohammed Siraj
+1529310,2026,2026-05-22,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,League,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,win,,55,,Ishan Kishan
+1529311,2026,2026-05-23,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,League,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Punjab Kings,win,,,7,SS Iyer
+1529312,2026,2026-05-24,"Wankhede Stadium, Mumbai",Mumbai,League,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,win,,30,,JC Archer
+1529313,2026,2026-05-24,"Eden Gardens, Kolkata",Kolkata,League,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,win,,40,,Kuldeep Yadav
+1535462,2026,2026-05-26,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Qualifier 1,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bengaluru,win,,92,,RM Patidar
+1535463,2026,2026-05-27,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Eliminator,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,win,,47,,V Suryavanshi
+1535464,2026,2026-05-29,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Qualifier 2,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Gujarat Titans,win,,,7,Shubman Gill
+1535465,2026,2026-05-31,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Final,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,win,,,5,V Kohli
